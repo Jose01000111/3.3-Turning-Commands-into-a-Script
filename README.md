@@ -18,11 +18,10 @@
   - Example: `./script.sh arg1 arg2`  
 - **for loops** 🔄: Repeat commands over a list  
   - Example:  
-    ```bash
+bash
     for FILE in *.txt; do
         echo "Processing $FILE"
-    done
-    ```  
+    done 
 - **echo** 🗣️: Print output to terminal  
   - Example: `echo "Hello World"`  
 - **Exit status** ✅: Indicates success/failure  
